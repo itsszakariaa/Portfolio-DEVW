@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,26 +18,41 @@
             </ul>
         </nav>
     </header>
-    <main class="projets">
-        <article class="projet">
-            <h3>Projet 1</h3>
-            <p>Description du projet 1</p>
-            <a href="projet1.html">Voir le projet 1</a>
-        </article>
-        <article class="projet">
-            <h3>Projet 2</h3>
-            <p>Description du projet 2</p>
-            <a href="projet2.html">Voir le projet 2</a>
-        </article>
-        <article class="projet">
-            <h3>Projet 3</h3>
-            <p>Description du projet 3</p>
-            <a href="projet3.html">Voir le projet 3</a>
-        </article>
+    <main class="projets container my-4">
+        <div class="row row-cols-1 md:row-cols-2 g-4">
+            <div class="col">
+                <article class="card projet">
+                    <div class="card-body">
+                        <h4 class="card-title">Projet 1</h4>
+                        <p class="card-text">Description du projet 1</p>
+                        <a href="projet1.html" class="card-link">Voir le projet 1</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card projet">
+                    <div class="card-body">
+                        <h4 class="card-title">Projet 2</h4>
+                        <p class="card-text">Description du projet 2</p>
+                        <a href="projet2.html" class="card-link">Voir le projet 2</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card projet">
+                    <div class="card-body">
+                        <h4 class="card-title">Projet 3</h4>
+                        <p class="card-text">Description du projet 3</p>
+                        <a href="projet3.html" class="card-link">Voir le projet 3</a>
+                    </div>
+                </article>
+            </div>
+        </div>
     </main>
 
     <footer>
         <p>&copy; 2026 AKIL Youcef. All rights reserved.</p>
     </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>
