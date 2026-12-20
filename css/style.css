@@ -177,13 +177,37 @@ h1, h2, h3 {
 }
 
 /* ---------- Accueil ---------- */
-.photo {
-    display: block;
+/* Illustration : les initiales AY (Grid : lettres en haut, légende en bas) */
+.monogramme {
+    --bleu-nuit: #0F1E3C;
+    --bleu-lettres: #1F3868;
+    --bleu-legende: #4C70A8;
+    display: grid;
+    grid-template-rows: 1fr auto;
     width: 100%;
     max-width: 24rem;
     aspect-ratio: 1 / 1;
     margin-left: auto;
-    object-fit: cover;
+    background-color: var(--bleu-nuit);
+}
+
+.monogramme-lettres {
+    align-self: center;
+    justify-self: center;
+    font-family: var(--police-titre);
+    font-size: 7rem;
+    line-height: 1;
+    color: var(--bleu-lettres);
+}
+
+.monogramme-legende {
+    padding: 1rem;
+    border-top: 1px solid rgb(76 112 168 / 35%);
+    font-size: 0.6875rem;
+    letter-spacing: 0.2em;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--bleu-legende);
 }
 
 .parcours {
@@ -413,9 +437,18 @@ h1, h2, h3 {
         font-size: 1.3125rem;
     }
 
-    .photo {
-        max-width: 12rem;
+    .monogramme {
+        max-width: 14rem;
         margin-left: 0;
+    }
+
+    .monogramme-lettres {
+        font-size: 4rem;
+    }
+
+    .monogramme-legende {
+        padding: 0.75rem;
+        font-size: 0.5625rem;
     }
 
     .parcours-item {
