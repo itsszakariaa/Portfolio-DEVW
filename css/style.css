@@ -1,336 +1,452 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
 
 :root {
-    --principale: #1F3868;
-    --foncee: #0F1E3C;
-    --texte: #1A1A1A;
-    --texte-doux: #6B6862;
     --fond: #F2F0EB;
     --surface: #FAF9F6;
+    --texte: #1A1A1A;
+    --texte-doux: #6B6862;
     --ligne: #D9D5CC;
+
     --police-titre: "Playfair Display", Georgia, serif;
     --police-texte: "Inter", Arial, sans-serif;
+
+    --espace-section: 6rem;
+}
+
+.sombre {
+    --fond: #141414;
+    --surface: #1C1C1C;
+    --texte: #EDEBE6;
+    --texte-doux: #9C988F;
+    --ligne: #2E2E2E;
+    color-scheme: dark;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 body {
+    --bs-bg-body: var(--fond);
+    --bs-fg-body: var(--texte);
+    --bs-border-color: var(--ligne);
+    --bs-primary-base: var(--texte);
+    --bs-primary-bg: var(--texte);
+    --bs-primary-contrast: var(--fond);
+    --bs-primary-fg: var(--texte);
+    --bs-primary-fg-emphasis: var(--texte);
+    --bs-primary-border: var(--texte);
+    --bs-primary-bg-subtle: var(--surface);
+    --bs-primary-bg-muted: var(--ligne);
+    --bs-primary-focus-ring: rgb(107 104 98 / 35%);
+
+  
+    color-scheme: light;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     font-family: var(--police-texte);
-    font-size: 18px;
-    line-height: 1.5;
+    font-size: 1rem;
+    line-height: 1.6;
     color: var(--texte);
     background-color: var(--fond);
 }
 
+main {
+    flex: 1;
+}
+
 h1, h2, h3 {
+    margin-top: 0;
     font-family: var(--police-titre);
     font-weight: 400;
-    line-height: 1.2;
+    line-height: 1.15;
+    color: var(--texte);
 }
 
-h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
+
+.btn-solid,
+.btn-outline {
+    --bs-btn-border-radius: 0;
+    --bs-btn-padding-x: 1.5rem;
+    --bs-btn-padding-y: 0.75rem;
 }
 
-h2 {
-    font-size: 28px;
-    margin-bottom: 16px;
+
+.site-header {
+    border-bottom: 1px solid var(--texte);
+    background-color: var(--fond);
 }
 
-a {
-    color: var(--principale);
+.navbar {
+    --bs-navbar-padding-x: 0.75rem;
+    --bs-navbar-min-height: 5rem;
+    --bs-navbar-color: var(--texte);
+    --bs-navbar-hover-color: var(--texte-doux);
+    --bs-navbar-active-color: var(--texte);
+    --bs-navbar-brand-color: var(--texte);
+    --bs-navbar-brand-hover-color: var(--texte);
 }
 
-/* En-tête et menu */
-header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    padding: 20px;
-    background-color: var(--principale);
-}
-
-.logo {
+.navbar-brand {
     font-family: var(--police-titre);
-    font-size: 24px;
-    color: #FFFFFF;
-    text-decoration: none;
+    font-size: 1.5rem;
 }
 
-nav ul {
-    display: flex;
-    gap: 24px;
+.nav-link {
+    font-size: 0.9375rem;
 }
 
-nav a {
-    color: #FFFFFF;
-    text-decoration: none;
-}
-
-nav a:hover,
-nav .actif {
+.nav-link.active {
     text-decoration: underline;
+    text-underline-offset: 0.4em;
 }
 
-/* Contenu principal */
-main {
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 24px;
+.btn-sombre {
+    border: 0;
+    background: none;
+    color: var(--texte-doux);
+    cursor: pointer;
 }
 
-section {
-    margin-top: 32px;
-    margin-bottom: 48px;
+.sombre .navbar-toggler-icon {
+    filter: invert(1);
 }
+
 
 .surtitre {
-    margin-bottom: 12px;
-    font-size: 14px;
+    margin-bottom: 1rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
     color: var(--texte-doux);
+}
+
+.titre-principal {
+    margin-bottom: 1.5rem;
+    font-size: 4.5rem;
+}
+
+.titre-page {
+    margin-bottom: 1.25rem;
+    font-size: 3.5rem;
+}
+
+.titre-section {
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
 }
 
 .intro {
-    margin-bottom: 24px;
-    font-size: 20px;
+    max-width: 34rem;
+    margin-bottom: 2.5rem;
+    font-family: var(--police-titre);
+    font-size: 1.625rem;
+    line-height: 1.4;
+}
+
+.intro-page {
+    max-width: 40rem;
+    margin-bottom: 0;
+    font-size: 1.25rem;
     color: var(--texte-doux);
 }
 
-.bouton {
-    display: inline-block;
-    padding: 10px 24px;
-    border-radius: 6px;
-    background-color: var(--principale);
-    color: #FFFFFF;
-    text-decoration: none;
+.hero,
+.entete-page {
+    padding-top: var(--espace-section);
+    padding-bottom: var(--espace-section);
 }
 
-.bouton:hover {
-    background-color: var(--foncee);
+.section {
+    padding-top: var(--espace-section);
+    padding-bottom: var(--espace-section);
+    border-top: 1px solid var(--ligne);
 }
 
-/* Tableaux */
-table {
-    width: 100%;
-}
-
-th {
-    padding: 12px;
-    background-color: var(--principale);
-    color: #FFFFFF;
-    font-weight: 400;
-}
-
-td {
-    padding: 12px;
-    background-color: var(--surface);
-}
-
-/* Accueil */
-.presentation {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 32px;
-}
 
 .monogramme {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex: 0 0 160px;
-    height: 160px;
-    background-color: var(--foncee);
+    --bleu-nuit: #0F1E3C;
+    --bleu-lettres: #1F3868;
+    --bleu-legende: #4C70A8;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    width: 100%;
+    max-width: 24rem;
+    aspect-ratio: 1 / 1;
+    margin-left: auto;
+    background-color: var(--bleu-nuit);
 }
 
-.monogramme span {
+.monogramme-lettres {
+    align-self: center;
+    justify-self: center;
     font-family: var(--police-titre);
-    font-size: 64px;
-    color: #FFFFFF;
+    font-size: 7rem;
+    line-height: 1;
+    color: var(--bleu-lettres);
 }
 
-.texte {
-    flex: 1 1 280px;
+.monogramme-legende {
+    padding: 1rem;
+    border-top: 1px solid rgb(76 112 168 / 35%);
+    font-size: 0.6875rem;
+    letter-spacing: 0.2em;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--bleu-legende);
 }
 
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+.parcours {
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-/* Page projets */
-.projets {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+
+.parcours-item {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--ligne);
+}
+
+.parcours-item:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.parcours-date {
+    font-size: 0.875rem;
+    color: var(--texte-doux);
+}
+
+.parcours-item h3 {
+    margin-bottom: 0.25rem;
+    font-size: 1.25rem;
+}
+
+.parcours-item p {
+    margin: 0;
+    color: var(--texte-doux);
 }
 
 .projet {
-    display: flex;
-    flex-direction: column;
-    flex: 1 1 280px;
-    gap: 12px;
-    padding: 20px;
-    border: 2px solid var(--ligne);
-    border-radius: 10px;
-    background-color: var(--surface);
+    --bs-card-bg: var(--surface);
+    --bs-card-border-color: var(--ligne);
+    --bs-card-border-radius: 0;
+    --bs-card-spacer-x: 2rem;
+    --bs-card-spacer-y: 2rem;
+    transition: border-color 0.2s;
 }
 
 .projet:hover {
-    border: 2px solid var(--principale);
+    --bs-card-border-color: var(--texte);
 }
 
-.projet h2 {
+.projet .card-title {
     margin-bottom: 0;
-    font-size: 24px;
+    font-size: 1.5rem;
 }
 
-.projet p {
+.projet .card-text {
+    margin-bottom: 0;
     color: var(--texte-doux);
 }
 
-.projet .bouton {
-    align-self: flex-start;
-    margin-top: auto;
+.projet-meta {
+    margin: 0;
+    font-size: 0.8125rem;
+    letter-spacing: 0.08em;
+    color: var(--texte-doux);
 }
 
 .technos {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.technos li {
-    padding: 2px 10px;
-    border: 1px solid var(--ligne);
-    font-size: 14px;
-    color: var(--texte-doux);
+.technos .badge {
+    --bs-badge-bg: transparent;
+    --bs-badge-color: var(--texte-doux);
+    --bs-badge-border-color: var(--ligne);
+    --bs-badge-border-radius: 0;
+    --bs-badge-font-weight: 400;
 }
 
-/* Pages de projet */
-.retour {
+.lien-retour {
     display: inline-block;
-    margin-bottom: 24px;
+    margin-bottom: 3rem;
+    font-size: 0.9375rem;
     color: var(--texte-doux);
     text-decoration: none;
 }
 
-.retour:hover {
+.lien-retour:hover {
     color: var(--texte);
 }
 
-.contenu p {
-    margin-bottom: 24px;
+.contenu-projet h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
 }
 
-.contenu ul {
-    padding-left: 24px;
+.contenu-projet p {
+    margin-bottom: 2.5rem;
 }
 
-.contenu li {
-    margin-bottom: 8px;
+.contenu-projet ul {
+    margin: 0;
+    padding-left: 1.25rem;
 }
 
-.suivant {
+.contenu-projet li {
+    margin-bottom: 0.5rem;
+}
+
+.fiche dt {
+    margin-bottom: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--texte-doux);
+}
+
+.fiche dd {
+    margin: 0 0 2rem;
+}
+
+.projet-suivant {
     display: flex;
     flex-wrap: wrap;
+    align-items: baseline;
     justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    padding-top: 24px;
+    gap: 1rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
     border-top: 1px solid var(--ligne);
 }
 
-.suivant a {
+.projet-suivant span {
+    font-size: 0.8125rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--texte-doux);
+}
+
+.projet-suivant a {
     font-family: var(--police-titre);
-    font-size: 24px;
+    font-size: 1.75rem;
+    color: var(--texte);
     text-decoration: none;
 }
 
-.suivant a:hover {
+.projet-suivant a:hover {
     text-decoration: underline;
 }
 
-/* Contact */
-.contact {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 48px;
+.form-control {
+    --bs-control-bg: var(--surface);
+    --bs-control-fg: var(--texte);
+    --bs-control-border-radius: 0;
+    --bs-control-box-shadow: none;
 }
 
-#contact {
-    display: flex;
-    flex-direction: column;
-    flex: 2 1 400px;
-    gap: 12px;
-}
-
-.champ {
-    padding: 10px;
-    border: 1px solid var(--ligne);
-    background-color: var(--surface);
-    font-family: var(--police-texte);
-    font-size: 18px;
-    color: var(--texte);
-}
-
-.choix {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-}
-
-#contact button {
-    align-self: flex-end;
-    padding: 10px 24px;
-    border: none;
-    border-radius: 6px;
-    background-color: var(--principale);
-    color: #FFFFFF;
-    font-size: 18px;
-}
-
-#contact button:hover {
-    background-color: var(--foncee);
+.form-label {
+    font-size: 0.875rem;
+    color: var(--texte-doux);
 }
 
 .liens {
-    flex: 1 1 240px;
-}
-
-.liens ul {
-    display: flex;
-    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .liens li {
-    padding: 16px 0;
+    padding: 1.25rem 0;
     border-top: 1px solid var(--ligne);
 }
 
 .liens span {
     display: block;
-    font-size: 14px;
+    margin-bottom: 0.25rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
     color: var(--texte-doux);
 }
 
-/* Pied de page */
-footer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 12px;
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 24px;
+.liens a {
+    color: var(--texte);
+    text-decoration: none;
+}
+
+.liens a:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    padding: 2rem 0;
     border-top: 1px solid var(--ligne);
-    font-size: 14px;
+    font-size: 0.875rem;
     color: var(--texte-doux);
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+    :root {
+        --espace-section: 3.5rem;
+    }
+
+    .titre-principal {
+        font-size: 2.75rem;
+    }
+
+    .titre-page {
+        font-size: 2.5rem;
+    }
+
+    .intro {
+        font-size: 1.3125rem;
+    }
+
+    .monogramme {
+        max-width: 14rem;
+        margin-left: 0;
+    }
+
+    .monogramme-lettres {
+        font-size: 4rem;
+    }
+
+    .monogramme-legende {
+        padding: 0.75rem;
+        font-size: 0.5625rem;
+    }
+
+    .parcours-item {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+
+    .lien-retour {
+        margin-bottom: 2rem;
+    }
 }
