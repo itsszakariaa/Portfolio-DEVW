@@ -1,81 +1,140 @@
-*{
+/* Variables de la charte */
+:root {
+    --principale: #000000;
+    --texte: #2B2B2B;
+    --fond: #ad9872;
+    --carte: #f4efe6;
+    --clair: #FFFFFF;
+}
+
+/* Mode sombre : posé sur body par js/script.js */
+.sombre {
+    --principale: #ad9872;
+    --texte: #F4F4F4;
+    --fond: #1E1E1E;
+    --carte: #2B2B2B;
+}
+
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-:root {
-    --principale: #000000;
-    --foncee: #000000;
-    --texte: #2B2B2B; 
-    --fond: #ad9872; 
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 body {
     font-family: Arial, sans-serif;
-    font-size: 18px;
     line-height: 1.5;
     color: var(--texte);
     background-color: var(--fond);
 }
 
-h1, h2, h3 {
+h1, h2 {
     color: var(--principale);
+}
+
+.sombre h1, .sombre h2 {
+    color: var(--clair);
+}
+
+h1, h2, p, table {
+    margin-bottom: 16px;
+}
+
+/* Navbar */
+header {
+    background-color: #000000;
+}
+
+.navbar {
+    padding: 12px 20px;
+    gap: 12px;
+}
+
+.navbar-brand {
+    color: var(--clair);
     font-weight: 700;
 }
 
-h1 {font-size: 36px;}
-h2 {font-size: 26px;margin-bottom: 10px;}
-h3 {font-size: 22px;margin-bottom: 10px;}
-
-p {
-    margin-bottom: 16px;
-}
-a {
-    color: var(--principale);
+/* Accueil : photo et présentation côte à côte (Flexbox via la grille) */
+.presentation {
+    align-items: center;
+    margin-bottom: 40px;
 }
 
-a:hover {
-    color: var(--foncee);
-}
-
-header {
-    background-color: var(--principale);
-    padding: 20px;
-    text-align: center;
-}
-
-header h1 {
-    color: #FFFFFF;
-    margin-bottom: 10px;
-}
-nav li{
-    display: inline-block;
-    margin: 10px;
-}
-nav a {
-    color: #FFFFFF;
-    text-decoration: none;
-    padding: 6px 14px;
-    border-radius: 6px;
-}
-nav a:hover {
-    color:#FFFFFF;
-    background-color: var(--foncee);
-}
-
-main {
-    padding: 40px 20px;
-    text-align: center;
-}
-
-main img {
-    border-radius: 0.5em;
-    border: 4px solid #FFFFFF;
+.photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid var(--clair);
+    border-radius: 8px;
     margin-bottom: 20px;
 }
 
-main p {
-    color: #000000;
+/* Box model */
+.parcours,
+.projet-detail,
+.liens {
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    background-color: var(--carte);
 }
 
+.table {
+    width: 100%;
+}
+
+/* Cartes projets */
+.projets {
+    row-gap: 24px;
+}
+
+.card {
+    background-color: var(--carte);
+    color: var(--texte);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-body a {
+    margin-top: auto;
+}
+
+.techno {
+    font-style: italic;
+}
+
+.periode {
+    font-weight: 700;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #000000;
+    color: var(--clair);
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Adaptation mobile */
+@media (max-width: 767px) {
+    .presentation {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

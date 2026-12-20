@@ -3,59 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Accueil - Youcef-Zakaria Akil</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header>
-        <h1>Welcome to My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
+      <nav class="navbar md:navbar-expand">
+        <a class="navbar-brand" href="index.html">Youcef-Zakaria Akil</a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="menu">
+          <div class="drawer-body">
+            <ul class="nav navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+              <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
-        </nav>
+          </div>
+        </dialog>
+        <button class="btn-outline theme-primary btn-sombre" type="button">Mode sombre</button>
+      </nav>
     </header>
-    <main>
 
-    <img src="assets/photo_de_profil.jpg" alt="Photo de profil" width="200" height="200" />
+    <main class="container py-7">
+      <section class="row presentation">
+        <div class="md:col-4">
+          <img src="assets/photo_de_profil.jpg" alt="Photo de Youcef-Zakaria Akil" class="photo" />
+        </div>
+        <div class="md:col-8">
+          <h1>Youcef-Zakaria Akil</h1>
+          <p>
+            Étudiant en Bachelor 1 Intelligence Artificielle à l'ECE Paris. Je m'intéresse
+            aux systèmes d'IA appliquée : agents LLM, pipelines RAG et applications orientées données.
+          </p>
+          <a href="projets.html" class="btn-solid theme-primary">Voir mes projets</a>
+        </div>
+      </section>
 
-    <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-      veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-      commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-      velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
-      est laborum.
-    </p>
-
-    <section>
-      <h3>Parcours Académique</h3>
-      <table>
+      <section class="parcours">
+        <h2>Parcours académique</h2>
+        <table class="table">
           <tr>
-            <th>Diplôme</th>
-            <th>Domaine</th>
-            <th>Année</th>
+            <th>Formation</th>
+            <th>Établissement</th>
+            <th>Années</th>
           </tr>
           <tr>
-            <td>Bachelor</td>
-            <td>IA Data</td>
-            <td>2026</td>
+            <td>Bachelor Intelligence Artificielle</td>
+            <td>ECE Paris</td>
+            <td>2026 - en cours</td>
           </tr>
           <tr>
-            <td>License</td>
-            <td>Informatique</td>
-            <td>2025</td>
-          </tr>
-      </table>
-    </section>
+            <td>Licence 1 Ingénierie Informatique (IA &amp; Systèmes de données)</td>
+            <td>Université de Montpellier</td>
+            <td>2025 - 2026</td>
+          </tr>          
+        </table>
+      </section>
     </main>
+
     <footer>
-        <p>&copy; 2026 AKIL Youcef. All rights reserved.</p>
+      <p>&copy; 2026 Youcef-Zakaria Akil</p>
     </footer>
-      <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>

@@ -3,42 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projets</title>
+    <title>Projets - Youcef-Zakaria Akil</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Mes Projets</h1>
-        <nav>
-            <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="projets.html">Projets</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <nav class="navbar md:navbar-expand">
+            <a class="navbar-brand" href="index.html">Youcef-Zakaria Akil</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="menu">
+                <div class="drawer-body">
+                    <ul class="nav navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </dialog>
+            <button class="btn-outline theme-primary btn-sombre" type="button">Mode sombre</button>
         </nav>
     </header>
-    <main class="projets">
-        <article class="projet">
-            <h3>Projet 1</h3>
-            <p>Description du projet 1</p>
-            <a href="projet1.html">Voir le projet 1</a>
-        </article>
-        <article class="projet">
-            <h3>Projet 2</h3>
-            <p>Description du projet 2</p>
-            <a href="projet2.html">Voir le projet 2</a>
-        </article>
-        <article class="projet">
-            <h3>Projet 3</h3>
-            <p>Description du projet 3</p>
-            <a href="projet3.html">Voir le projet 3</a>
-        </article>
+
+    <main class="container py-7">
+        <h1>Mes projets</h1>
+        <section class="row projets">
+            <div class="md:col-6 lg:col-4">
+                <article class="card h-100">
+                    <div class="card-body">
+                        <h2 class="card-title">Pipeline multi-agents RAG</h2>
+                        <p class="card-text">Analyse d'images enrichie par une base de connaissances métier.</p>
+                        <p class="techno">Python, LangChain, ChromaDB, HuggingFace, PySide6</p>
+                        <a href="projet1.html" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
+                </article>
+            </div>
+            <div class="md:col-6 lg:col-4">
+                <article class="card h-100">
+                    <div class="card-body">
+                        <h2 class="card-title">DocFlow</h2>
+                        <p class="card-text">Application de gestion documentaire basée sur des agents IA.</p>
+                        <p class="techno">FastAPI, LangChain, LangGraph, PostgreSQL</p>
+                        <a href="projet2.html" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
+                </article>
+            </div>
+            <div class="md:col-6 lg:col-4">
+                <article class="card h-100">
+                    <div class="card-body">
+                        <h2 class="card-title">Rapport des Français aux médias</h2>
+                        <p class="card-text">Analyse d'un jeu de données à grande échelle avec du machine learning.</p>
+                        <p class="techno">Python, Machine Learning, Data Warehouse</p>
+                        <a href="projet3.html" class="btn-solid theme-primary">Voir le projet</a>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 AKIL Youcef. All rights reserved.</p>
+        <p>&copy; 2026 Youcef-Zakaria Akil</p>
     </footer>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
