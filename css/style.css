@@ -1,10 +1,4 @@
-/* =========================================================
-   style.css — chargé après Bootstrap.
-   Bootstrap 6 range ses règles dans des @layer : les règles
-   de ce fichier (hors layer) passent donc devant les siennes.
-   ========================================================= */
 
-/* ---------- Charte ---------- */
 :root {
     --fond: #F2F0EB;
     --surface: #FAF9F6;
@@ -18,7 +12,6 @@
     --espace-section: 6rem;
 }
 
-/* Mode sombre : classe posée sur body par js/script.js */
 .sombre {
     --fond: #141414;
     --surface: #1C1C1C;
@@ -28,7 +21,7 @@
     color-scheme: dark;
 }
 
-/* ---------- Base ---------- */
+
 * {
     box-sizing: border-box;
 }
@@ -39,7 +32,6 @@ img {
 }
 
 body {
-    /* Les couleurs de Bootstrap suivent la charte (et le mode sombre) */
     --bs-bg-body: var(--fond);
     --bs-fg-body: var(--texte);
     --bs-border-color: var(--ligne);
@@ -53,8 +45,7 @@ body {
     --bs-primary-bg-muted: var(--ligne);
     --bs-primary-focus-ring: rgb(107 104 98 / 35%);
 
-    /* Bootstrap suit le thème de l'ordinateur (clair ou sombre) :
-       on impose le clair, .sombre repasse en dark */
+  
     color-scheme: light;
 
     display: flex;
@@ -79,7 +70,7 @@ h1, h2, h3 {
     color: var(--texte);
 }
 
-/* Boutons Bootstrap : angles droits, plus sobres */
+
 .btn-solid,
 .btn-outline {
     --bs-btn-border-radius: 0;
@@ -87,7 +78,7 @@ h1, h2, h3 {
     --bs-btn-padding-y: 0.75rem;
 }
 
-/* ---------- En-tête et menu ---------- */
+
 .site-header {
     border-bottom: 1px solid var(--texte);
     background-color: var(--fond);
@@ -128,7 +119,7 @@ h1, h2, h3 {
     filter: invert(1);
 }
 
-/* ---------- Titres et textes communs ---------- */
+
 .surtitre {
     margin-bottom: 1rem;
     font-size: 0.8125rem;
@@ -167,7 +158,6 @@ h1, h2, h3 {
     color: var(--texte-doux);
 }
 
-/* ---------- Sections ---------- */
 .hero,
 .entete-page {
     padding-top: var(--espace-section);
@@ -180,8 +170,7 @@ h1, h2, h3 {
     border-top: 1px solid var(--ligne);
 }
 
-/* ---------- Accueil ---------- */
-/* Illustration : les initiales AY (Grid : lettres en haut, légende en bas) */
+
 .monogramme {
     --bleu-nuit: #0F1E3C;
     --bleu-lettres: #1F3868;
@@ -220,7 +209,7 @@ h1, h2, h3 {
     list-style: none;
 }
 
-/* Grid : la date à gauche, le diplôme à droite */
+
 .parcours-item {
     display: grid;
     grid-template-columns: 11rem 1fr;
@@ -249,7 +238,6 @@ h1, h2, h3 {
     color: var(--texte-doux);
 }
 
-/* ---------- Cartes projets ---------- */
 .projet {
     --bs-card-bg: var(--surface);
     --bs-card-border-color: var(--ligne);
@@ -297,7 +285,6 @@ h1, h2, h3 {
     --bs-badge-font-weight: 400;
 }
 
-/* ---------- Page d'un projet ---------- */
 .lien-retour {
     display: inline-block;
     margin-bottom: 3rem;
@@ -370,7 +357,6 @@ h1, h2, h3 {
     text-decoration: underline;
 }
 
-/* ---------- Contact ---------- */
 .form-control {
     --bs-control-bg: var(--surface);
     --bs-control-fg: var(--texte);
@@ -412,7 +398,6 @@ h1, h2, h3 {
     text-decoration: underline;
 }
 
-/* ---------- Pied de page ---------- */
 .site-footer {
     padding: 2rem 0;
     border-top: 1px solid var(--ligne);
@@ -424,7 +409,7 @@ h1, h2, h3 {
     margin: 0;
 }
 
-/* ---------- Adaptation mobile ---------- */
+
 @media (max-width: 768px) {
     :root {
         --espace-section: 3.5rem;
