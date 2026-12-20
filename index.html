@@ -4,95 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Youcef-Zakaria Akil · Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400;500&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar md:navbar-expand container">
-            <a class="navbar-brand" href="index.html">Youcef-Zakaria Akil</a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu" aria-label="Ouvrir le menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="menu">
-                <div class="drawer-body">
-                    <ul class="nav navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
-                        <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        <li class="nav-item"><button class="nav-link btn-sombre" type="button">Mode sombre</button></li>
-                    </ul>
-                </div>
-            </dialog>
+    <header>
+        <a class="logo" href="index.html">Youcef-Zakaria Akil</a>
+        <nav>
+            <ul>
+                <li><a class="actif" href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section class="container hero">
-            <div class="row align-items-center g-10">
-                <div class="md:col-7">
-                    <p class="surtitre">Bachelor Intelligence Artificielle · ECE Paris</p>
-                    <h1 class="titre-principal">Youcef-Zakaria Akil</h1>
-                    <p class="intro">Étudiant en intelligence artificielle, je conçois des systèmes d'IA appliquée&nbsp;: agents LLM, pipelines RAG et applications orientées données.</p>
-                    <div class="d-flex flex-wrap gap-3">
-                        <a href="projets.html" class="btn-solid theme-primary">Voir mes projets</a>
-                        <a href="contact.html" class="btn-outline theme-primary">Me contacter</a>
-                    </div>
-                </div>
-                <div class="md:col-5 order-first md:order-last">
-                    <div class="monogramme" role="img" aria-label="Initiales AY, Akil Youcef-Zakaria">
-                        <span class="monogramme-lettres">AY</span>
-                        <span class="monogramme-legende">Akil Youcef-Zakaria · Paris</span>
-                    </div>
+        <section class="presentation">
+            <div class="monogramme">
+                <span>AY</span>
+            </div>
+            <div class="texte">
+                <p class="surtitre">Bachelor Intelligence Artificielle · ECE Paris</p>
+                <h1>Youcef-Zakaria Akil</h1>
+                <p class="intro">Étudiant en intelligence artificielle, je conçois des systèmes d'IA appliquée : agents LLM, pipelines RAG et applications orientées données.</p>
+                <div class="actions">
+                    <a class="bouton" href="projets.html">Voir mes projets</a>
+                    <a class="bouton" href="contact.html">Me contacter</a>
                 </div>
             </div>
         </section>
 
-        <section class="container section">
-            <div class="row g-8">
-                <div class="md:col-4">
-                    <h2 class="titre-section">Parcours</h2>
-                </div>
-                <div class="md:col-8">
-                    <ul class="parcours">
-                        <li class="parcours-item">
-                            <span class="parcours-date">2026 — aujourd'hui</span>
-                            <div>
-                                <h3>Bachelor Intelligence Artificielle</h3>
-                                <p>ECE Paris</p>
-                            </div>
-                        </li>
-                        <li class="parcours-item">
-                            <span class="parcours-date">2025 — 2026</span>
-                            <div>
-                                <h3>Licence 1 Ingénierie Informatique, IA et Systèmes de données</h3>
-                                <p>Université de Montpellier</p>
-                            </div>
-                        </li>
-                        <li class="parcours-item">
-                            <span class="parcours-date">2021 — 2025</span>
-                            <div>
-                                <h3>Années sabbatiques</h3>
-                                <p>Compositeur et producteur en studio de musique</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+        <section>
+            <h2>Parcours</h2>
+            <table>
+                <tr>
+                    <th>Années</th>
+                    <th>Formation</th>
+                    <th>Établissement</th>
+                </tr>
+                <tr>
+                    <td>2026 — aujourd'hui</td>
+                    <td>Bachelor Intelligence Artificielle</td>
+                    <td>ECE Paris</td>
+                </tr>
+                <tr>
+                    <td>2025 — 2026</td>
+                    <td>Licence 1 Ingénierie Informatique, IA et Systèmes de données</td>
+                    <td>Université de Montpellier</td>
+                </tr>
+                <tr>
+                    <td>2021 — 2025</td>
+                    <td>Années sabbatiques : compositeur et producteur</td>
+                    <td>Studio de musique</td>
+                </tr>
+            </table>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="container d-flex flex-wrap justify-content-between gap-3">
-            <p>&copy; 2026 Youcef-Zakaria Akil</p>
-            <p>HTML, CSS, Bootstrap et JavaScript</p>
-        </div>
+    <footer>
+        <p>© 2026 Youcef-Zakaria Akil</p>
+        <p>HTML et CSS</p>
     </footer>
-
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-    <script src="js/script.js"></script>
 </body>
 </html>

@@ -4,87 +4,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact · Youcef-Zakaria Akil</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400;500&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar md:navbar-expand container">
-            <a class="navbar-brand" href="index.html">Youcef-Zakaria Akil</a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu" aria-label="Ouvrir le menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="menu">
-                <div class="drawer-body">
-                    <ul class="nav navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-                        <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
-                        <li class="nav-item"><button class="nav-link btn-sombre" type="button">Mode sombre</button></li>
-                    </ul>
-                </div>
-            </dialog>
+    <header>
+        <a class="logo" href="index.html">Youcef-Zakaria Akil</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a class="actif" href="contact.html">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section class="container entete-page">
+        <section>
             <p class="surtitre">Contact</p>
-            <h1 class="titre-page">Me contacter</h1>
-            <p class="intro-page">Une question, une proposition de stage ou un projet&nbsp;? Écrivez-moi, je réponds rapidement.</p>
+            <h1>Me contacter</h1>
+            <p class="intro">Une question, une proposition de stage ou un projet ? Écrivez-moi, je réponds rapidement.</p>
         </section>
 
-        <section class="container section">
-            <div class="row g-10">
-                <div class="md:col-7">
-                    <form id="contact" class="d-flex flex-column gap-5">
-                        <div class="form-field">
-                            <label for="nom" class="form-label">Nom</label>
-                            <input type="text" class="form-control" id="nom" name="nom" required>
-                        </div>
-                        <div class="form-field">
-                            <label for="email" class="form-label">E-mail</label>
-                            <input type="email" class="form-control" id="email" name="email" required>
-                        </div>
-                        <div class="form-field">
-                            <label for="message" class="form-label">Message</label>
-                            <textarea class="form-control" id="message" name="message" rows="6" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-solid theme-primary align-self-start">Envoyer</button>
-                    </form>
+        <section class="contact">
+            <form id="contact" action="#" method="get">
+                <label for="nom">Nom</label>
+                <input class="champ" type="text" id="nom" name="nom" required>
+
+                <label for="email">E-mail</label>
+                <input class="champ" type="email" id="email" name="email" required>
+
+                <label for="sujet">Sujet</label>
+                <select class="champ" id="sujet" name="sujet">
+                    <option value="">Choisir...</option>
+                    <option value="stage">Proposition de stage</option>
+                    <option value="projet">Projet</option>
+                    <option value="autre">Autre</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea class="champ" id="message" name="message" required></textarea>
+
+                <div class="choix">
+                    <input type="radio" id="mail" name="canal" value="mail">
+                    <label for="mail">Par e-mail</label>
+                    <input type="radio" id="tel" name="canal" value="tel">
+                    <label for="tel">Par téléphone</label>
                 </div>
-                <div class="md:col-4 md:offset-1">
-                    <h2 class="titre-section">Liens utiles</h2>
-                    <ul class="liens">
-                        <li>
-                            <span>E-mail</span>
-                            <a href="mailto:youcef.akil@outlook.fr">youcef.akil@outlook.fr</a>
-                        </li>
-                        <li>
-                            <span>LinkedIn</span>
-                            <a href="https://www.linkedin.com/in/youcef-zakaria-akil/">youcef-zakaria-akil</a>
-                        </li>
-                        <li>
-                            <span>GitHub</span>
-                            <a href="https://github.com/itsszakariaa">itsszakariaa</a>
-                        </li>
-                    </ul>
+
+                <div class="choix">
+                    <input type="checkbox" id="ok" name="ok">
+                    <label for="ok">J'accepte d'être recontacté</label>
                 </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+
+            <div class="liens">
+                <h2>Liens utiles</h2>
+                <ul>
+                    <li>
+                        <span>E-mail</span>
+                        youcef.akil@outlook.fr
+                    </li>
+                    <li>
+                        <span>LinkedIn</span>
+                        <a href="https://www.linkedin.com/in/youcef-zakaria-akil/" target="_blank">youcef-zakaria-akil</a>
+                    </li>
+                    <li>
+                        <span>GitHub</span>
+                        <a href="https://github.com/itsszakariaa" target="_blank">itsszakariaa</a>
+                    </li>
+                </ul>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="container d-flex flex-wrap justify-content-between gap-3">
-            <p>&copy; 2026 Youcef-Zakaria Akil</p>
-            <p>HTML, CSS, Bootstrap et JavaScript</p>
-        </div>
+    <footer>
+        <p>© 2026 Youcef-Zakaria Akil</p>
+        <p>HTML et CSS</p>
     </footer>
-
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-    <script src="js/script.js"></script>
 </body>
 </html>
