@@ -53,6 +53,10 @@ body {
     --bs-primary-bg-muted: var(--ligne);
     --bs-primary-focus-ring: rgb(107 104 98 / 35%);
 
+    /* Bootstrap suit le thème de l'ordinateur (clair ou sombre) :
+       on impose le clair, .sombre repasse en dark */
+    color-scheme: light;
+
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -369,6 +373,7 @@ h1, h2, h3 {
 /* ---------- Contact ---------- */
 .form-control {
     --bs-control-bg: var(--surface);
+    --bs-control-fg: var(--texte);
     --bs-control-border-radius: 0;
     --bs-control-box-shadow: none;
 }
